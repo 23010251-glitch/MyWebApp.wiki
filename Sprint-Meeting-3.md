@@ -12,6 +12,7 @@ Ví dụ:
 Route::get('/', 'App\Http\Controllers\ThuVienController@welcome');
 
 # User Story 6: Controllers (Bộ điều khiển)
+
 class ThuVienController extends Controller
 {
     public function welcome(){

@@ -38,3 +38,7 @@ class ThuVienController extends Controller
     @endfor
 
 </div>
+
+# review
+![alt](url)
+<img width="684" height="247" alt="Son_MVC" src="https://github.com/user-attachments/assets/4fb07c0e-ab7f-4c2e-9cd1-c181c3a05693" />

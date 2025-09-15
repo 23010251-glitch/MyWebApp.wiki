@@ -30,7 +30,7 @@ Migration (di chuyển, chuyển đổi) là quá trình chuyển dữ liệu, h
 ## Code
 php artisan make:migration create_books_table
 
-## Code
+Code
 
 <?php
 

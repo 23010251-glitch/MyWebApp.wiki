@@ -12,7 +12,7 @@ Thực thể (Entity) – một đối tượng cụ thể trong code (ví dụ:
 
 Quan hệ (Relationship) – mô tả mối liên kết giữa các thực thể.
 
-# Code
+## Code
 use Illuminate\Database\Eloquent\Model;
 
 class Book extends Model
@@ -24,13 +24,13 @@ class Book extends Model
     ];
 }
 # User Story 8: Migration
-Miêu tả
+## Miêu tả
 Migration (di chuyển, chuyển đổi) là quá trình chuyển dữ liệu, hệ thống, hoặc nền tảng từ nơi này sang nơi khác — thường với mục tiêu nâng cấp, tối ưu, hoặc thay đổi công nghệ.
 
-# Code
+## Code
 php artisan make:migration create_books_table
 
-Code
+## Code
 
 <?php
 

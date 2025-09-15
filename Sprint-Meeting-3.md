@@ -1,4 +1,4 @@
-#User Story 5: Route (Ánh xạ)
+# User Story 5: Route (Ánh xạ)
 là thiết lập đường dẫn (URL) để ứng dụng biết khi người dùng truy cập vào đường dẫn đó thì sẽ hiển thị nội dung hoặc thực hiện hành động gì
 
 Ví dụ:
@@ -11,7 +11,7 @@ Ví dụ:
 
 Route::get('/', 'App\Http\Controllers\ThuVienController@welcome');
 
-#User Story 6: Controllers (Bộ điều khiển)
+# User Story 6: Controllers (Bộ điều khiển)
 class ThuVienController extends Controller
 {
     public function welcome(){
@@ -24,7 +24,7 @@ class ThuVienController extends Controller
     }
 }
 
-#User Story 7: View
+# User Story 7: View
 <div class="row">
 
     @for($i = 0; $i < 2; $i++)

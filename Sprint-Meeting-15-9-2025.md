@@ -62,6 +62,4 @@ return new class extends Migration
         Schema::dropIfExists('books');
     }
 };
-
-
 # User story 9: ORM
